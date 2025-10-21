@@ -1,0 +1,24 @@
+Q1. in-network queuing of packets sent by server in the absence of congestion
+  Internet: each router queues incoming packets (using a FIFO discipline by default), and sends out the packet at the head of the queue as soon as possible
+  CW1: no difference
+
+Q2. in-network effects caused by congestion
+  Internet: routers drop packets exceeding their queues
+  CW1: forward some of the packets that exceed the queue back to the server instead of dropping 
+
+Q3. server-side delivery guarantees
+  Internet: TCP servers guarantee reliable delivery by processing ACKs and retransmitting non-ACKed packets
+  CW1: dropped or corrupted packets are not resent by the server
+
+Q4. client-side reaction to unnecessary retransmissions
+  Internet: clients drop the additional duplicates
+  CW1: no difference
+
+Q5. client-side storage of received packets
+  Internet: <TODO>
+  CW1: <TODO>
+
+Q6. client-side reaction to retransmissions sent before 3 duplicate ACKs
+  Internet: <TODO>
+  CW1: <TODO>
+

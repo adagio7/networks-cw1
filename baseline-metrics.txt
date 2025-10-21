@@ -1,0 +1,84 @@
+
+** Stats for test A1 **
+[Command: python3 client.py --set-queue-delay=0.1 --drop-server-packets=3]
+# different lines in client file --> 0
+# server packets in first window --> 1
+# RTTs to complete flow --> 20
+# server packets after the file transfer completed --> 0
+
+** Stats for test A2 **
+[Command: python3 client.py --set-queue-delay=0.1 --drop-server-packets=6,7]
+# different lines in client file --> 0
+# server packets in first window --> 1
+# RTTs to complete flow --> 20
+# server packets after the file transfer completed --> 0
+
+** Stats for test A3 **
+[Command: python3 client.py --set-queue-delay=0.3 --drop-client-packets=3,10,18]
+# different lines in client file --> 0
+# server packets in first window --> 1
+# RTTs to complete flow --> 10
+# server packets after the file transfer completed --> 0
+
+** Stats for test B1 **
+[Command: python3 client.py --set-queue-delay=0.1 --set-server-initcwnd=5 --max-acks-per-round=4]
+# different lines in client file --> 0
+# server packets in first window --> 5
+# RTTs to complete flow --> 9
+# server packets after the file transfer completed --> 0
+
+** Stats for test B2 **
+[Command: python3 client.py --set-queue-delay=0.1 --set-server-initcwnd=7 --drop-server-packet=2]
+# different lines in client file --> 0
+# server packets in first window --> 6
+# RTTs to complete flow --> 7
+# server packets after the file transfer completed --> 0
+
+** Stats for test B3 **
+[Command: python3 client.py --set-queue-delay=0.03 --set-server-initcwnd=8 --drop-server-packet=6]
+# different lines in client file --> 0
+# server packets in first window --> 7
+# RTTs to complete flow --> 7
+# server packets after the file transfer completed --> 0
+
+** Stats for test C1 **
+[Command: python3 client.py --set-queue-delay=0.1 --set-server-buffer-size=4]
+# different lines in client file --> 0
+# server packets in first window --> 1
+# RTTs to complete flow --> 11
+# server packets after the file transfer completed --> 0
+
+** Stats for test C2 **
+[Command: python3 client.py --set-queue-delay=0.1 --set-server-buffer-size=4 --drop-server-packets=15 --max-acks-per-round=3]
+# different lines in client file --> 0
+# server packets in first window --> 1
+# RTTs to complete flow --> 14
+# server packets after the file transfer completed --> 0
+
+** Stats for test C3 **
+[Command: python3 client.py --set-queue-delay=0.3 --set-server-buffer-size=4 --set-server-initcwnd=4 --drop-server-packets=14]
+# different lines in client file --> 0
+# server packets in first window --> 4
+# RTTs to complete flow --> 10
+# server packets after the file transfer completed --> 0
+
+** Stats for test D1 **
+[Command: python3 client.py --set-queue-delay=0.1 --set-server-buffer-size=1 --set-server-buffer-size-changes=2@5]
+# different lines in client file --> 0
+# server packets in first window --> 1
+# RTTs to complete flow --> 16
+# server packets after the file transfer completed --> 0
+
+** Stats for test D2 **
+[Command: python3 client.py --set-queue-delay=0.1 --set-server-initcwnd=3 --set-server-buffer-size=4 --set-server-buffer-size-changes=-2@4]
+# different lines in client file --> 0
+# server packets in first window --> 3
+# RTTs to complete flow --> 24
+# server packets after the file transfer completed --> 0
+
+** Stats for test D3 **
+[Command: python3 client.py --set-queue-delay=0.3 --set-server-initcwnd=2 --set-server-buffer-size=3 --drop-server-packets=3 --set-server-buffer-size-changes=-1@4,2@8 --max-acks-per-round=3]
+# different lines in client file --> 0
+# server packets in first window --> 2
+# RTTs to complete flow --> 18
+# server packets after the file transfer completed --> 0
