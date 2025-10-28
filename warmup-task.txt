@@ -15,10 +15,10 @@ Q4. client-side reaction to unnecessary retransmissions
   CW1: no difference
 
 Q5. client-side storage of received packets
-  Internet: <TODO>
-  CW1: <TODO>
+  Internet: TCP clients buffer out-of-order packets and reorder them before delivering to the application
+  CW1: clients only accept packets in order and discard out-of-order packets by sending duplicate ACKs
 
 Q6. client-side reaction to retransmissions sent before 3 duplicate ACKs
-  Internet: <TODO>
-  CW1: <TODO>
+  Internet: TCP clients continue sending duplicate ACKs for out-of-order packets until the missing packet arrives
+  CW1: clients limit ACK responses to prevent excessive duplicate ACKs (maxacksround parameter controls this)
 
